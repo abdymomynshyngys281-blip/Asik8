@@ -1,0 +1,23 @@
+/* ===== HERO SECTION ===== */
+.hero {
+  height: 100vh;
+  position: relative;
+  background: url('11.jpg') center/cover no-repeat;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); /* затемнение фона для контраста */
+}
+
+.hero div {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero h1, .hero p {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}

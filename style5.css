@@ -1,0 +1,66 @@
+/* ===== RESERVATION PAGE BACKGROUND ===== */
+.reservation-bg {
+  position: relative;
+  min-height: 100vh;
+  background: url('11.jpg') center/cover no-repeat;
+}
+
+.reservation-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+.reservation-bg .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== FORM STYLE ===== */
+#reservationForm {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#reservationForm:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Text styling for hero section */
+.reservation-bg h2, .reservation-bg p {
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact-info {
+  background-color: #111;
+}
+
+.contact-info h5 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+  color: #f5c542;
+}
+
+.contact-info p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.social-icons a {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  color: #f5c542;
+}
+
+/* ===== MAP SECTION ===== */
+.map-section iframe {
+  filter: grayscale(30%) brightness(90%);
+}

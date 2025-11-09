@@ -1,0 +1,17 @@
+/* ===== GALLERY PAGE ===== */
+.gallery-img {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+#lightboxImage {
+  display: block;
+  margin: 0 auto;
+  border: 4px solid #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
